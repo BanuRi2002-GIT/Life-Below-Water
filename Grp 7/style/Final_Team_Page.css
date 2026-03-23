@@ -1,0 +1,519 @@
+/*----------------------------------------------TEAM PAGE CSS "START" FROM HERE------------------------------------------*/
+
+.amazing_team{
+  height: 950px;
+  width: 650px;
+  background-color: rgba(255,255,255,0.6);
+  position: relative;
+  bottom: 100px;
+  margin-left: 50px;
+  border-radius: 10px;
+}
+
+.student01{
+  height: 350px;
+  width: 300px;
+  background-color: white;
+  margin-left: 750px;
+  position: absolute;
+  bottom: 260px;/*------------------------------before 300px*/
+  border-radius: 10px;
+  overflow: hidden;
+  transition:  0.3s;
+  cursor: pointer;
+  border: 6px solid aqua;
+}
+
+.student01:hover{
+  transform: scale(1.05);
+}
+
+.student02{
+  height: 350px;
+  width: 300px;
+  background-color: red;
+  margin-left: 1100px;
+  position: absolute;
+  bottom: 260px;/*-----------------------before 300px*/
+  border-radius: 10px;
+  overflow: hidden;
+  transition:  0.3s;
+  cursor: pointer;
+  border: 6px solid aqua;
+}
+
+.student02:hover{
+  transform: scale(1.05);
+}
+
+.student03{
+  height: 350px;
+  width: 300px;
+  background-color: yellow;
+  margin-left: 750px;
+  position: absolute;
+  top: 630px;
+  bottom: 0px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition:  0.3s;
+  cursor: pointer;
+  border: 6px solid aqua;
+}
+
+.student03:hover{
+  transform: scale(1.05);
+}
+
+.student04{
+  height: 350px;
+  width: 300px;
+  background-color: blue;
+  margin-left: 1100px;
+  top: 500px;
+  position: absolute;
+  top: 630px;/*--------------------------------------------------------before 590px*/
+  bottom: 0px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+  cursor: pointer;
+  border: 6px solid aqua;
+}
+
+.student04:hover{
+  transform: scale(1.05);
+}
+
+.s1_media{
+  height: 70px;
+  width: 300px;
+  background-color: rgba(255,255,255,0.7);
+  position: absolute;
+  margin-left: 750px;
+  top: 540px;/*---------------------------------------before 500px*/
+  border-radius: 10px;
+  overflow: visible;
+  transition: 0.3s ease;
+  
+}
+
+.s1_media:hover{
+  transform: scale(1.05);
+}
+
+.s2_media{
+  height: 70px;
+  width: 300px;
+  background-color: rgba(255,255,255,0.7);
+  position: absolute;
+  margin-left: 1100px;
+  top: 540px;/*---------------------------------------------before 500px*/
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.s2_media:hover{
+  transform: scale(1.05);
+}
+
+.s3_media{
+  height: 70px;
+  width: 300px;
+  background-color: rgba(255,255,255,0.7);
+  position: absolute;
+  margin-left: 750px;
+  top: 1000px;/*---------------------------------------------------------------------before 960px */
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.s3_media:hover{
+  transform: scale(1.05);
+}
+
+.s4_media{
+  height: 70px;
+  width: 300px;
+  background-color: rgba(255,255,255,0.7);
+  position: absolute;
+  margin-left: 1100px;
+  top: 1000px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.s4_media:hover{
+  transform: scale(1.05);
+}
+
+.team_discribe{
+  height: 650px;
+  width: 550px;
+  background-color: rgba(0, 191, 255,0.7);
+  margin-left: 50px;
+  position: absolute;
+  top: 230px;
+  border-radius: 10px;
+  transition:0.3s;
+  border: 5px solid white;
+  color: white;
+}
+
+.team_discribe:hover{
+  transform:scale(1.05);
+}
+
+.s1_slideup{
+  height: 27%;
+  position: absolute;
+  bottom: -100%;
+  width: 100%;
+  padding: 10px;
+  background-color: rgba(255,255,255,0.6);
+  transition: bottom 0.3s ease;
+  overflow: hidden;
+}
+
+.student01:hover .s1_slideup{
+  bottom: 0;
+}
+
+.s2_slideup{
+  height: 25%;
+  position: absolute;
+  bottom: -100%;
+  width: 100%;
+  padding: 10px;
+  background-color: rgba(255,255,255,0.7);
+  transition: bottom 0.3s ease;
+  overflow: hidden;
+}
+
+.student02:hover .s2_slideup{
+  bottom: 0;
+}
+
+.s3_slideup{
+  height: 25%;
+  position: absolute;
+  bottom: -100%;
+  width: 100%;
+  padding: 10px;
+  background-color: rgba(255,255,255,0.7);
+  transition: bottom 0.3s ease;
+  overflow: hidden;
+}
+
+.student03:hover .s3_slideup{
+  bottom: 0;
+}
+
+.s4_slideup{
+  height: 25%;
+  position: absolute;
+  bottom: -100%;
+  width: 100%;
+  padding: 10px;
+  background-color: rgba(255,255,255,0.7);
+  transition: bottom 0.3s ease;
+  overflow: hidden;
+}
+
+.student04:hover .s4_slideup{
+  bottom: 0;
+}
+
+.student01_image{
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.student02_image{
+  object-fit: cover;
+  height: 100%;
+  width: 100%
+}
+
+.student03_image{
+  object-fit: cover;
+  height: 100%;
+  width:100%;
+}
+
+.student04_image{
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.student01_02_03_04_facebook{
+  height: 30px;
+  width: 30px;
+  position: absolute;
+  top: 35px;
+  right: 190px;
+  transition: 0.1s ease;
+  cursor: pointer;
+  background-color: aqua;
+  border-radius: 80px;
+}
+
+.student01_02_03_04_facebook:hover{
+  transform: scale(1.2);
+}
+
+.student01_02_03_04_instagram{
+  height: 30px;
+  width: 30px;
+  position: absolute;
+  top: 35px;
+  right: 130px;
+  transition: 0.1s ease;
+  cursor: pointer;
+  background-color: aqua;
+  border-radius: 10px;
+
+}
+
+.student01_02_03_04_instagram:hover{
+  transform: scale(1.2);
+}
+
+.student01_02_03_04_x{
+  height: 30px;
+  width: 30px;
+  position: absolute;
+  top: 35px;
+  right: 70px;
+  transition: 0.1 ease;
+  cursor: pointer;background-color: aqua;
+  border: 1px solid black;
+  border-radius: 8px;
+  
+
+}
+
+.student01_02_03_04_x:hover{
+  transform: scale(1.2);
+}
+
+.student01_02_03_04_text{
+  font-family: verdana;
+  font-weight: bold;
+  position: absolute;
+  left: 68px;
+  bottom: 25px;
+  
+}
+
+
+.our{
+  font-family: courier;
+  font-weight: bold;
+  position: relative;
+  top: 10px;
+  text-align: center;
+  font-size: 70px;
+}
+
+.amazing{
+  font-family: courier;
+  font-weight: bold;
+  position: relative;
+  bottom: 105px;
+  text-align: center;
+  font-size: 90px;
+  color: rgb(5, 37, 180);
+  
+}
+
+.team{
+  font-family: courier;
+  font-weight: bold;
+  position: relative;
+  bottom: 220px;
+  text-align: center;
+  font-size: 70px;
+}
+/*---------------------------------------------TEAM PAGE CSS END HERE---------------------------------------------------*/
+
+
+/*----------------------------------------HEADER AND FOOTER CSS START FROM HERE-----------------------------------------*/ 
+.headertop{
+  display: flex;   
+  font-family: 'Times New Roman', Times, serif;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  
+}
+
+
+#logo{
+max-width: 250px;
+height:auto;
+}
+
+.navigation {
+display: flex;
+align-items: center;
+margin-top: 0px;/*--------------------------------before have (-70px)------------------------------*/
+
+
+
+}
+
+.navigation a{
+ text-decoration: none;
+ color: rgb(0, 0, 0);
+ padding : 6px 15px;
+ border-radius: 20px;
+ margin-left: 5px;
+ font-weight: 600;
+ font-size: 20px;
+}
+
+.navigation a:hover,
+.navigation a.active{
+ background: rgb(120, 170, 213);
+ color: aliceblue;
+ border-radius: 40px;
+}
+
+.footer {
+background:#58a0ec;
+}
+
+.footer-cont-main {
+display: grid;
+grid-template-columns: repeat(5, 1fr);
+gap: 20px;
+padding: 20px;
+}
+
+.footer-logo {
+grid-column: span 1;
+}
+
+.footer-img {
+max-width: 300px;
+height: auto;
+margin-left: 15px;
+}
+
+.social-icons {
+display: flex;
+justify-content: flex-start;
+gap: 10px;
+margin-top: 6px;
+
+}
+
+.social-icon {
+display: flex;
+align-items: center;
+justify-content: center;
+width: 35px;
+height: 35px;
+background-color: white;
+border-radius: 50%;
+box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+transition: background-color 0.3s ease;
+}
+
+.social-icon i {
+color: #1446a2;
+font-size: 16px;
+transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+background-color: #1b1957;
+}
+
+.social-icon:hover i {
+color: white;
+}
+
+.footer-cont {
+max-width: 300px;
+height:auto;
+}
+
+.footer h4 {
+color: #387be8;
+margin-bottom: 15px;
+}
+
+.footer ul {
+list-style-type: none;
+padding: 0;
+margin: 0;
+}
+
+.footer li {
+margin-bottom: 10px;
+}
+
+.footer a {
+text-decoration: none;
+color:  #0b3597;
+font-size: 14px;
+transition: color 0.3s ease;
+}
+
+.footer a:hover {
+color: #1f9399;
+}
+
+.footer-2 {
+background-color: #0033FF;
+padding: 10px 0;
+}
+
+.copyright {
+text-align: center;
+}
+
+.copy-cont {
+font-size: 12px;
+color: rgb(255, 255, 255);
+}
+
+@media (max-width: 1024px) {
+.footer-cont-main {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.footer-logo {
+  grid-column: span 3;
+  text-align: center;
+}
+
+.social-icons {
+  justify-content: center;
+}
+}
+
+@media (max-width: 768px) {
+.footer-cont-main {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.footer-logo {
+  grid-column: span 2;
+}
+}
+
+@media (max-width: 480px) {
+.footer-cont-main {
+  grid-template-columns: 1fr;
+}
+
+.footer-logo {
+  grid-column: span 1;
+}
+}
+/*--------------------------------------------HEADER AND FOOTER CSS END HERE-------------------------------------------*/

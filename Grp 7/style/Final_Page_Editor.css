@@ -1,0 +1,256 @@
+/*--------------------------------------------- CSS STYLES PAGE MAIN CONTENT STARTS FROM HERE----------------------------*/
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #d5f0fa;
+}
+
+.container {
+  display: flex;
+  flex-direction: row-reverse;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+main {
+  flex: 3;
+}
+aside {
+  flex: 1;
+  background-color: #f4f4f4;
+  padding: 15px;
+  border: 1px solid #ddd;
+  margin-right: 20px;
+}
+section {
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  background-color: #fafafa;
+}
+header, footer {
+  text-align: center;
+  padding: 10px 0;
+}
+
+.ref li{
+  list-style: none;
+  padding-bottom: 9px;
+}
+
+aside a{
+  text-decoration : none;
+}
+
+aside li{
+  padding-bottom: 4px;
+}
+
+.stud {
+  text-align: center;
+  line-height: 0;
+  background-color: rgba(0, 204, 255, 0.416);
+  color: white;
+  margin-top: 160px;
+  border-radius: 10px;
+}
+
+.top {
+  position: fixed;
+  bottom: 5%;
+  right: 5%;
+}
+      
+.top a {
+  padding: 10px 20px; /* Adds padding for button-like feel */
+  background-color: #007bff; /* Button color */
+  color: white; /* Text color */
+  text-decoration: none; /* Removes underline */
+  border-radius: 20px; /* Rounds the corners */
+  font-size: 12px; /* Adjust font size */
+  font-weight: bold; /* Make the text stand out */
+}
+
+.top a:hover {
+  background-color: #0056b3; /* Darker shade on hover */
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow */
+}
+/*--------------------------------------------- CSS STYLES FOR PAGE MAIN CONTENT ENDS HERE------------------------------*/
+
+  
+/*-----------------------------------------CSS STYLES FOR HEADER & FOOTER STARTS FROM HERE-----------------------------*/ 
+header{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center  ;
+  z-index: 100;
+}  
+
+#logo{
+  max-width: 250px;
+  height:auto;
+  margin-left: 8px;
+}
+ 
+.navigation a{
+   text-decoration: none;
+   color: rgb(52, 61, 125);
+   padding: 6px 15px;
+   border-radius: 2opx;
+   margin: 0 10px;
+   font-weight: 600;
+   font-size: 20px;
+}
+
+.navigation a:hover,
+.navigation a.active{
+   background: rgb(120, 170, 213);
+   color: aliceblue;
+   border-radius: 40px;
+}
+.space{
+  text-align: center;
+  min-height: 1500px;
+  padding: 50px 0;
+  flex-grow: 1; 
+}
+.footer {
+  background:#58a0ec;
+}
+
+.footer-cont-main {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.footer-logo {
+  grid-column: span 1;
+}
+
+.footer-img {
+  max-width: 300px;
+  height: auto;
+  margin-left: 15px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-top: 6px;
+
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  background-color: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+.social-icon i {
+  color: #1446a2;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: #1b1957;
+}
+
+.social-icon:hover i {
+  color: white;
+}
+
+.footer-cont {
+  max-width: 300px;
+  height:auto;
+}
+
+.footer h4 {
+  color: #387be8;
+  margin-bottom: 15px;
+}
+
+.footer ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer li {
+  margin-bottom: 10px;
+}
+
+.footer a {
+  text-decoration: none;
+  color:  #0b3597;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #1f9399;
+}
+
+.footer-2 {
+  background-color: #0033FF;
+  padding: 10px 0;
+}
+
+.copyright {
+  text-align: center;
+}
+
+.copy-cont {
+  font-size: 12px;
+  color: #307FBF;
+}
+
+@media (max-width: 1024px) {
+  .footer-cont-main {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .footer-logo {
+    grid-column: span 3;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-cont-main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .footer-logo {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-cont-main {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-logo {
+    grid-column: span 1;
+  }
+}
+/*-----------------------------------------CSS STYLES FOR HEADER & FOOTER ENDS HERE----------------------------------*/   

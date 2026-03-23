@@ -1,0 +1,149 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+body {
+  min-height: 1600px;
+  background: #ffffff;
+}
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+
+#logo {
+  max-width: 300px;
+  height: auto;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: rgb(3, 11, 70);
+  padding: 6px 15px;
+  border-radius: 2opx;
+  margin: 0 10px;
+  padding: 20px;
+}
+
+.navigation a:hover,
+.navigation a.active {
+  background: rgb(120, 170, 213);
+  color: aliceblue;
+  border-radius: 40px;
+}
+.space {
+  text-align: center;
+  min-height: 1500px;
+  padding: 50px 0;
+  flex-grow: 1;
+}
+.footer {
+  background: #58a0ec;
+}
+
+.footer-cont-main {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.footer-logo {
+  grid-column: span 1;
+}
+
+.footer-img {
+  max-width: 300px;
+  height: auto;
+  margin-left: 15px;
+}
+
+.footer-cont {
+  max-width: 300px;
+  height: auto;
+}
+
+.footer h4 {
+  color: #387be8;
+  margin-bottom: 15px;
+}
+
+.footer ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer li {
+  margin-bottom: 10px;
+}
+
+.footer a {
+  text-decoration: none;
+  color: #0b3597;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #1f9399;
+}
+
+.footer-2 {
+  background-color: #0033ff;
+  padding: 10px 0;
+}
+
+.copyright {
+  text-align: center;
+}
+
+.copy-cont {
+  font-size: 12px;
+  color: #307fbf;
+}
+
+@media (max-width: 1024px) {
+  .footer-cont-main {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-logo {
+    grid-column: span 3;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-cont-main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-logo {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-cont-main {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-logo {
+    grid-column: span 1;
+  }
+}

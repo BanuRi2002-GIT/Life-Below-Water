@@ -1,0 +1,265 @@
+/*-------------------------------------------HEADER CSS "STARTS" FROM HERE-----------------------------------------------*/
+header{
+  width: 100%;
+  display: flex;
+  font-family: 'Times New Roman', Times, serif;
+  justify-content: space-between;
+  align-items: center  ;
+  /*z value deleted*/
+}  
+
+#logo{
+  max-width: 250px;
+  height:auto;
+  margin-left: 8px;
+  margin-top: 8px;
+}
+
+ 
+.navigation a{
+   text-decoration: none;
+   color: rgb(0, 0, 0);
+   padding: 6px 15px;
+   border-radius: 2opx;
+   margin: 0 10px;
+   font-weight: 600;
+  margin-left: 5px;
+  font-size: 20px;
+}
+
+.navigation a:hover,
+.navigation a.active{
+   background: rgb(120, 170, 213);
+   color: aliceblue;
+   border-radius: 40px;
+}
+.space{
+  text-align: center;
+  min-height: 1500px;
+  padding: 50px 0;
+  flex-grow: 1; 
+}
+
+/*----------------------------------------------------------HEADER CSS "ENDS" HERE------------------------------------*/
+
+/*-----------------------------------------------------------FOOTER "STARTS" FROM HERE------------------------------*/
+
+.footer {
+  background:#58a0ec;
+}
+
+.footer-cont-main {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.footer-logo {
+  grid-column: span 1;
+}
+
+.footer-img {
+  max-width: 300px;
+  height: auto;
+  margin-left: 15px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-top: 6px;
+
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  background-color: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+.social-icon i {
+  color: #1446a2;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: #1b1957;
+}
+
+.social-icon:hover i {
+  color: white;
+}
+
+.footer-cont {
+  max-width: 300px;
+  height:auto;
+}
+
+.footer h4 {
+  color: #387be8;
+  margin-bottom: 15px;
+}
+
+.footer ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer li {
+  margin-bottom: 10px;
+}
+
+.footer a {
+  text-decoration: none;
+  color:  #0b3597;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #1f9399;
+}
+
+.footer-2 {
+  background-color: #0033FF;
+  padding: 10px 0;
+}
+
+.copyright {
+  text-align: center;
+}
+
+.copy-cont {
+  font-size: 12px;
+  color: #f1f5f8;
+}
+
+@media (max-width: 1024px) {
+  .footer-cont-main {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .footer-logo {
+    grid-column: span 3;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-cont-main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .footer-logo {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-cont-main {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-logo {
+    grid-column: span 1;
+  }
+}
+
+ /*-----------------------------------------------------------FOOTER"ENDS"  HERE------------------------------*/   
+
+ /*--------------------------------------------------------FEEDBACK FORM CSS "STARS" FROM HERE-------------------*/
+ 
+
+.slide {
+width: 700px;    /* Adjust width */
+height: 1700px;    /*Adjust height */
+background-color: rgba(255,255,255,0.5);
+position: relative;
+margin-top: 0px;
+margin-bottom: 100px;
+left:375px;
+border:8px solid rgb(48, 202, 245); 
+background-size: cover; /* Optional: Makes sure the image covers the entire background */
+
+}
+
+.slide-header {
+height: 200px;  /* Adjust the height of the header section */
+background-image: url(feedback_background.jpg);
+background-size: cover;
+text-align: center;
+font-family: Verdana;
+font-size: 50px;
+color: white;
+display: flex;
+justify-content: center;
+align-items: center;
+text-shadow: 2px 2px 4px rgba(0, 200, 255, 0.9);
+
+}
+
+/* Star Rating Styles */
+.star-rating {
+direction: rtl;
+display: inline-block;
+font-size: 30px;
+margin-top: 20px;
+}
+
+.star-rating input {
+display: none;
+}
+
+.star-rating label {
+color: #ccc;
+cursor: pointer;
+border: 3px solid aqua;
+border-radius: 10px;
+background-image: url(star_background.png);
+background-size: cover;
+font-size: 50px;
+/*padding: 50px;*/
+}
+
+.star-rating input:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label{
+color: gold;
+
+} 
+
+/* Basic styling for the submit button */
+button[type="submit"] {
+  background-image: url(submit_button01.png);
+  background-size: cover;
+  background-position: center;
+  background-color: rgba(255,255,255,0.7);  
+  cursor: pointer;
+  transition: transform 0.3s, background-image 0.3s; /* Add transition for background image */
+}
+
+/* Hover effect - changing background to an image */
+button[type="submit"]:hover {
+  background-image: url(submit_button02.jpg); /* Replace with your actual image URL */
+  background-size: cover; /* Ensure the image covers the button completely */
+  background-position: center; /* Position the image in the center */
+  transform: scale(1.05);  /* Slightly enlarge the button */
+}
+
+
+
+ /*--------------------------------------------------------FEEDBACK FORM CSS "ENDS"  HERE-------------------*/

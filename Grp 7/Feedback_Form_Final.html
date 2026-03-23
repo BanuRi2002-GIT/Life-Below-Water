@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback_Form_Final</title>
+    <link rel="icon" type="image/png" href="Images/png.jpg">
+    <link rel="stylesheet" href="style/Feedback_Form_Final.css">
+</head>
+<body>
+  <img class="background_image"  alt="background image of page" src="images/feedback_background.jpg" style=" height: 100%; width: 100%; object-fit: cover; position: fixed;z-index: -1;">
+    <header>
+        <img src="images/logoacopy.png" alt="logoacopy.png" id="logo">
+        <nav class="navigation">
+          <a href="index.html">Home</a>
+          <a href="User.html">User Profile</a>
+          <a href="volunteer.html">Volunteering</a>
+          <a href="table.html">Table</a>
+          <a href="Feedback_Form_Final.html"  class="active">FeedBack</a>
+          <a href="Sitemap.html">Sitemap</a>
+          <a href="Final_Team_Page.html">Team</a>
+        </nav>
+    </header>
+    
+
+    <!--FEEDBACK FORM STARTS HERE--> 
+    <form>
+    <div class="slide" style="border-radius: 10px;" >
+      <div class="slide-header" style="border-radius: 10px;">
+        <strong>FEEDBACK FORM</strong>
+      </div>
+
+      
+        <!--NAME SECTION STARTS HERE-->
+        <label style="margin-left: 40px; font-family: verdana; font-size: 18PX;"><b>1. NAME :</b></label>
+        <input type="text"  name="name" maxlength="50" style="height: 40px; width: 500px; font-size: 20px; border-radius: 10px; background-color: rgba(255,255,255,0.7); margin-top: 20px; margin-left: 10px; font-weight: bold;" placeholder="ENTER YOUR FULL NAME " required>
+        <!--The required attribute ensures the user cannot submit the form without providing an email.-->
+        <!--NAME SECTION ENDS HERE-->
+
+
+        <!--EMAIL SECTION STARTS HERE-->
+        <label style="margin-left: 40px; font-family: verdana; font-size: 18PX;"><b>2. EMAIL :</b></label>
+        <input type="email" name="email" maxlength="50" style="height: 40px; width: 500px; font-size: 20px; border-radius: 10px; background-color: rgba(255,255,255,0.7); margin-top: 20px; margin-left: 5px; font-weight: bold;" placeholder="ENTER YOUR EMAIL " required>
+        <!--EMAIL SECTION ENDS HERE-->
+
+
+        <!--TEL.NUMBER SECTION STARTS HERE-->
+        <label for="phone" style="margin-left: 40px; font-family: verdana; font-size: 18PX;"><b>3. TEL . NUMBER :</b></label>
+        <input type="tel" id="phone" name="phone"  style="height: 40px; width: 420px; font-size: 20px; border-radius: 10px; background-color: rgba(255,255,255,0.7); margin-top: 20px; margin-left: 5px; font-weight: bold;" placeholder="ENTER YOUR MOBILE NUMBER " maxlength="12" required>
+        <!--TEL.NUMBER SECTION ENDS HERE-->
+
+
+        <!--DOB SECTION STARTS HERE-->
+        <label for="dob"  style="margin-left: 40px; font-family: verdana; font-size: 18PX;"><b>4. DATE OF BIRTH :</b></label>
+        <input type="date" id="dob" style="height: 40px; width: 400px; font-size: 20px; border-radius: 10px; background-color: rgba(255,255,255,0.7); margin-top: 20px; margin-left: 5px; font-weight: bold;"  required>
+        <!--DOB SECTION ENDS HERE-->
+
+
+      <!--FIRST TIME VISIT CHECK SECTION STARTS HERE-->
+      <p style="margin-left: 40px; font-family: verdana; font-size: 20px; margin-top: 55px;" ><b>5. IS THIS YOUR FIRST TIME VISITING HERE ?</b></p>
+      <label for="yes" style="font-size: 19px; margin-left: 200px; font-family: verdana;"><b>Yes</b></label>
+      <input type="radio" id="yes" name="choice" value="yes">
+      <label for="no" style="font-size: 19px; margin-left: 150px; font-family: verdana;"><b>No</b></label>
+      <input type="radio" id="no" name="choice" value="no">
+      <!--FIRST TIME VISIT CHECK SECTION ENDS HERE-->
+
+
+      <!--HOW YOU KNOW ABOUT WEBSITE SECTION STARTS HERE-->
+      <p style="margin-left: 40px; font-family: verdana; font-size: 20px; margin-top: 45px;"><b>6. HOW DO YOU KNOW ABOUT US ?</b></p>
+
+      <label  for="ad" style="font-size: 17px; font-family: verdana; margin-left: 75px; "><b>ADVERTICEMENT</b></label><!--ADVERTICEMENT-->
+      <input type="radio"  id="ad" name="howtoknow" value="ADVERTICEMENT"><!--ADVERTICEMENT-->
+
+      <label for="flyer"  style="font-size: 17px; font-family: verdana; margin-left: 15px;"><b>FLYER</b></label><!--FLYER-->
+      <input type="radio" id="flyer" name="howtoknow"><!--FLYER-->
+
+      <label for="socialmedia" style="font-size: 17px;  font-family: verdana; margin-left: 35px; "><b>SOCIAL MEDIA</b></label><!--SOCIAL MEDIA-->
+      <input type="radio" id="socialmedia" name="howtoknow"><br><!--SOCIAL MEDIA-->
+
+      <label for="searchengine" style="font-size: 17px; font-family: verdana; margin-left: 75px; position: relative; top: 10px;  "><b>SEARCH ENGINE</b></label><!--SEARCH ENGINE-->
+      <input type="radio" name="howtoknow" id="searchengine" style="position: relative; top: 10px;"><!--SEARCH ENGINE-->
+
+      <label for="friends" style="font-size: 17px; font-family: verdana; margin-left: 20px; position: relative; top: 10px;"><b>FRIENDS</b></label><!--FRIENDS-->
+      <input type="radio" id="friends" name="howtoknow" style="position: relative; top: 10px;"><!--FRIENDS-->
+
+      <label for="other" style="font-size: 17px; font-family: verdana; margin-left: 10px; position: relative; top: 10px;"><b>OTHER(explain below)</b></label><!--OTHER-->
+      <input type="radio" id="other" name="howtoknow" style="position: relative; top: 10px;"><!--OTHER-->
+  
+      <label for="otherbox"  style="margin-left: 70px; font-family: verdana; font-size: 17PX;"><b>OTHER</b></label>
+      <input type="text" id="otherbox" name="howtoknow" maxlength="50" style="height: 50px; width: 450px; font-size: 17px; border-radius: 10px; background-color: rgba(255,255,255,0.7); margin-top: 20px; margin-left: 1px; font-weight: bold;" placeholder="EXPLAIN HERE " required><br>
+      <!--HOW YOU KNOW ABOUT WEBSITE SECTION ENDS HERE-->
+
+
+      <!--METHOD TO UPDATE SECTION STARTS HERE-->
+      <label for="updates" style="margin-left: 50px; font-family: verdana; font-size: 20PX; "><b>7. SELECT A METHOD TO GET UPDATES :</b></label>
+      <select id="updates" name="country" style="height: 35px; width: 100px; font-size: 17px; border-radius: 10px; background-color: rgba(255,255,255,0.7); margin-top: 50px; margin-left: 5px; font-weight: bold; ">
+        <option value="email">EMAIL</option>
+        <option value="mobile">MOBILE </option>
+      </select><br>
+      <!--METHOD TO UPDATE SECTION ENDS HERE-->
+
+
+      <!--SUGGETION AND COMMENT SECTION STARTS HERE-->
+      <label for="suggetions" style="margin-left: 50px; font-family: verdana; font-size: 18PX; position: relative; top: 55px;"><b>8. SUGGETIONS OR COMMENTS IMPROVEMENT IN FUTURE ?</b></label>
+      <textarea name="suggetions" id="suggetions" style="position: relative; top: 70px; left: 80px; border-radius: 10px; height: 175px; width: 500px;  font-family: verdana; font-weight: bold; font-size: 17px; background-color: rgba(255,255,255,0.7); border-color: black;" placeholder="COMMENT HERE" ></textarea><br>
+  
+      <label for="file" style="margin-left: 85px; font-family: verdana; font-size: 18PX;"><b>&#9734;Upload Image :</b></label>
+      <input type="file" id="file"  accept="image/*" style="height: 40px; width: 300px; font-size: 17px; border-radius: 10px; background-color: rgba(255,255,255,0.7); margin-top: 80px; margin-left: 5px; font-weight: bold; " >
+      <!--SUGGETION AND COMMENT SECTION STARTS HERE-->    
+
+  
+      <!-- Star  Rating Section STARTS FROM HERE -->
+      <p style="position: relative; top: 50px;  font-family: verdana; font-weight: bold; font-size: 30px; text-align: center; text-decoration: underline; text-decoration-color: aqua;"><b>REVIEW US</b></p>
+      <div class="star-rating" style="position: relative; top: 10px; left: 220px;">
+        <input type="radio" id="star5" name="rating" value="5">
+        <label for="star5" >&#9733;</label>
+        <input type="radio" id="star4" name="rating" value="4">
+        <label for="star4">&#9733;</label>
+        <input type="radio" id="star3" name="rating" value="3">
+        <label for="star3">&#9733;</label>
+        <input type="radio" id="star2" name="rating" value="2">
+        <label for="star2">&#9733;</label>
+        <input type="radio" id="star1" name="rating" value="1">
+        <label for="star1">&#9733;</label><br>
+      </div>
+      <!-- Star  Rating Section ENDS FROM HERE -->
+
+  
+      <!--SUBMIT BUTTON STARTS HERE-->
+      <button type="submit" style="position: relative; top: 200px; left: -50px; border: none; border-radius: 100px; border: 5px solid aqua; font-weight: bold; height: 70px; width: 250px; font-size: 30px;color: white;">SUBMIT</button>
+      <!--SUBMIT BUTTON ENDS HERE-->
+
+      
+    </div>
+    </form>
+    <footer class="section footer">
+      <div class="footer-cont-main">
+        <div class="footer-logo" style="margin-top: 50px">
+          <img src="images/logoacopy.png" alt="Footer Logo" class="footer-img" />
+        </div>
+        <div class="footer-cont" style="margin: 30px">
+          <div class="use-links">
+            <h4>Website Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="User.html">User Profile</a></li>
+              <li>
+                <a href="volunteer.html">Volunteering</a>
+              </li>
+              <li><a href="table.html">Table</a></li>
+              <li><a href="Feedback_Form_Final.html">FeedBack</a></li>
+              <li><a href="sitemap.html">Sitemap</a></li>
+              <li><a href="Final_Team_Page.html">Team</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-cont" style="margin-top: 30px">
+          <div class="use-links">
+            <h4>Useful Links</h4>
+            <ul>
+              <li>
+                <a href="https://www.globalgoals.org/terms-conditions/"
+                  >Conditions</a
+                >
+              </li>
+              <li>
+                <a href="https://www.globalgoals.org/privacy-policy/"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a href="https://www.globalgoals.org/cookies/">Cookies</a>
+              </li>
+              <li>
+                <a href="https://www.globalgoals.org/anti-corruption/"
+                  >Anti Corruption</a
+                >
+              </li>
+              <li>
+                <a href="https://www.globalgoals.org/asset-licence/"
+                  >Asset License</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-cont" style="margin-top: 30px">
+          <div class="cont-pages">
+            <h4>Content Pages</h4>
+            <ul>
+              <li><a href="content_ST1.html">Content 01</a></li>
+
+              <li><a href="contentBanuri.html">Content 02</a></li>
+              <li>
+                <a href="Final_Content_Page.html">Content 03</a>
+              </li>
+              <li><a href="Content04.html">Content 04</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-cont" style="margin-top: 30px">
+          <div class="our-team">
+            <h4>Student Pages</h4>
+            <ul>
+              <li>
+                <a href="pageEditor_ST1.html">Student 01</a>
+              </li>
+              <li><a href="PageEditor.html">Student 02</a></li>
+              <li><a href="Final_Page_Editor.html">Student 03</a></li>
+              <li><a href="Student04.html">Student 04</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+        <div class="section footer-2">
+          <div class="copyright">
+            <div class="copy-cont">
+              <p>&copy; Copyright <b>United Nations</b>. All rights Reserved.<br>
+              <b>Design By Group 7</b></p>
+            </div>
+          </div>
+        </div>
+      </footer>
+</body>
+</html>
